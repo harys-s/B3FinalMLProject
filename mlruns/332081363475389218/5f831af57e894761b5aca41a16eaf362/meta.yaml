@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/micha/Documents/Harys/MLF/part1/../mlruns/332081363475389218/5f831af57e894761b5aca41a16eaf362/artifacts
+end_time: 1797523406552
+entry_point_name: ''
+experiment_id: '332081363475389218'
+lifecycle_stage: active
+run_id: 5f831af57e894761b5aca41a16eaf362
+run_name: pca_linear_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797523399096
+status: 3
+tags: []
+user_id: micha

@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/micha/Documents/Harys/MLF/part1/../mlruns/332081363475389218/models/m-e7d88dfc8c3943a0b7d38d6a699bebb2/artifacts
+creation_timestamp: 1797523327160
+experiment_id: '332081363475389218'
+last_updated_timestamp: 1797523345058
+model_id: m-e7d88dfc8c3943a0b7d38d6a699bebb2
+model_type: null
+name: model
+source_run_id: 5ddde9b5a80c49f19cac497e0240d9e3
+status: 2
+status_message: null

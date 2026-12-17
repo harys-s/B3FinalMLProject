@@ -1,0 +1,9 @@
+artifact_location: file:///c:/Users/micha/Documents/Harys/MLF/part1/../mlruns/332081363475389218
+creation_time: 1797521651640
+effective_trace_archival_retention: null
+experiment_id: '332081363475389218'
+last_update_time: 1797521651640
+lifecycle_stage: active
+name: Part1_Possum_Regression
+trace_location: null
+workspace: default

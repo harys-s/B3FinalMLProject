@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/micha/Documents/Harys/MLF/part1/../mlruns/332081363475389218/1bab44eb03fb424f9de8d638389c30d1/artifacts
+end_time: 1797521841922
+entry_point_name: ''
+experiment_id: '332081363475389218'
+lifecycle_stage: active
+run_id: 1bab44eb03fb424f9de8d638389c30d1
+run_name: pca_ridge_alpha_cv
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797521835169
+status: 3
+tags: []
+user_id: micha

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/micha/Documents/Harys/MLF/part1/../mlruns/332081363475389218/9ff7bd4b822a4029aedd6fc94267fffb/artifacts
+end_time: 1797521915852
+entry_point_name: ''
+experiment_id: '332081363475389218'
+lifecycle_stage: active
+run_id: 9ff7bd4b822a4029aedd6fc94267fffb
+run_name: ridge_alpha_cv
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797521908771
+status: 3
+tags: []
+user_id: micha
