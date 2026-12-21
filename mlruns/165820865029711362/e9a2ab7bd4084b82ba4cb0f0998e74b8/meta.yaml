@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/e9a2ab7bd4084b82ba4cb0f0998e74b8/artifacts
+end_time: 1797502434079
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: e9a2ab7bd4084b82ba4cb0f0998e74b8
+run_name: Parameter_Selection_Tables
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797502433705
+status: 3
+tags: []
+user_id: root

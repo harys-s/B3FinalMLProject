@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/e14db1c711c047fd9823a852387a0c9b/artifacts
+end_time: 1797852569839
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: e14db1c711c047fd9823a852387a0c9b
+run_name: Cluster_Interpretation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797852569545
+status: 3
+tags: []
+user_id: root

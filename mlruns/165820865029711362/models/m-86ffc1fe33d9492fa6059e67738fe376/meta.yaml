@@ -1,0 +1,10 @@
+artifact_location: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/models/m-86ffc1fe33d9492fa6059e67738fe376/artifacts
+creation_timestamp: 1797509194496
+experiment_id: '165820865029711362'
+last_updated_timestamp: 1797509206527
+model_id: m-86ffc1fe33d9492fa6059e67738fe376
+model_type: null
+name: dbscan_model
+source_run_id: 577ff1b2504545ebb9f86aa8a7e88a4e
+status: 2
+status_message: null

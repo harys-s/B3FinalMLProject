@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/0e61b164f10d4783b09f8fcb7dc3c834/artifacts
+end_time: 1797849776942
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 0e61b164f10d4783b09f8fcb7dc3c834
+run_name: GMM_Components_3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797849776507
+status: 3
+tags: []
+user_id: root

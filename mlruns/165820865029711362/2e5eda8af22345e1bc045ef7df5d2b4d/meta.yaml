@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/2e5eda8af22345e1bc045ef7df5d2b4d/artifacts
+end_time: 1797502424365
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 2e5eda8af22345e1bc045ef7df5d2b4d
+run_name: KMeans_K_9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797502423991
+status: 3
+tags: []
+user_id: root

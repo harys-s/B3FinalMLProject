@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/9d2fe0b838854bb5a1bf3079d1f19386/artifacts
+end_time: 1797784325878
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 9d2fe0b838854bb5a1bf3079d1f19386
+run_name: KMeans_Selection_Curves
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797784325182
+status: 3
+tags: []
+user_id: root

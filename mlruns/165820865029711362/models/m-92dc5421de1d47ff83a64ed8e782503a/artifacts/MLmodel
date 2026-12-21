@@ -1,0 +1,15 @@
+artifact_path: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/models/m-92dc5421de1d47ff83a64ed8e782503a/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-92dc5421de1d47ff83a64ed8e782503a
+model_size_bytes: 31976
+model_uuid: m-92dc5421de1d47ff83a64ed8e782503a
+prompts: null
+run_id: e8258539325749aa8dda6017265a835d
+utc_time_created: '2026-12-21 10:42:46.290586'

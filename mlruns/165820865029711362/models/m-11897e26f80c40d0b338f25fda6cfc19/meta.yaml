@@ -1,0 +1,10 @@
+artifact_location: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/models/m-11897e26f80c40d0b338f25fda6cfc19/artifacts
+creation_timestamp: 1797853681040
+experiment_id: '165820865029711362'
+last_updated_timestamp: 1797853687594
+model_id: m-11897e26f80c40d0b338f25fda6cfc19
+model_type: null
+name: gmm_model
+source_run_id: b6d427ddab6f4c92b1a12aca3274a1e6
+status: 2
+status_message: null

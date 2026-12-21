@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/f29b235639004df685f6b9c466584044/artifacts
+end_time: 1797849781472
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: f29b235639004df685f6b9c466584044
+run_name: GMM_Selection_Curves
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797849781187
+status: 3
+tags: []
+user_id: root

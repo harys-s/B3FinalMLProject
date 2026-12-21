@@ -1,0 +1,10 @@
+artifact_location: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/models/m-a8a2bcbd27b34e8f8abf0f0978744f62/artifacts
+creation_timestamp: 1797853519800
+experiment_id: '165820865029711362'
+last_updated_timestamp: 1797853529159
+model_id: m-a8a2bcbd27b34e8f8abf0f0978744f62
+model_type: null
+name: kmeans_model
+source_run_id: 1a61b8cb31f7457ab7253dc76cf20fe9
+status: 2
+status_message: null

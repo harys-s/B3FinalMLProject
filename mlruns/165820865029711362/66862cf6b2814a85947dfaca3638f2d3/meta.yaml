@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/66862cf6b2814a85947dfaca3638f2d3/artifacts
+end_time: 1797784898025
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 66862cf6b2814a85947dfaca3638f2d3
+run_name: DBSCAN_K_Distance_Plot
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797784897728
+status: 3
+tags: []
+user_id: root

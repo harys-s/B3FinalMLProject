@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/54ea148463b340258cf2c08ccd915fe8/artifacts
+end_time: 1797851887146
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 54ea148463b340258cf2c08ccd915fe8
+run_name: Clustering_ARI_Results
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797851886375
+status: 3
+tags: []
+user_id: root

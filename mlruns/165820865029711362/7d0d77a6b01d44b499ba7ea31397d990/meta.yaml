@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/7d0d77a6b01d44b499ba7ea31397d990/artifacts
+end_time: 1797785166050
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 7d0d77a6b01d44b499ba7ea31397d990
+run_name: DBSCAN_eps_1.5_min_7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797785165497
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/MLProject/mlruns/165820865029711362/97fe038d6c0548b7b1885b27779c54f5/artifacts
+end_time: 1797850477616
+entry_point_name: ''
+experiment_id: '165820865029711362'
+lifecycle_stage: active
+run_id: 97fe038d6c0548b7b1885b27779c54f5
+run_name: KMeans_3D_Visualisation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797850476981
+status: 3
+tags: []
+user_id: root
